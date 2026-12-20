@@ -1,10 +1,10 @@
 # TradingView Scanner
-This data is retrieved from TradingView Scanner API, Last updated at 2026-12-19T22:38:19.160Z
+This data is retrieved from TradingView Scanner API, Last updated at 2026-12-20T02:44:40.086Z
 
 ## Recomendation
 | Stoch | WR | BBPower | UO | Ichimoku | RSI | HullMA9 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Sell | Neutral | Neutral | Neutral | Neutral | Sell | Sell |
+| Neutral | Neutral | Neutral | Neutral | Neutral | Sell | Sell |
 
 ## Pivot Points Classic
 | S3 | S2 | S1 | Middle | R1 | R2 | R3 |
@@ -34,9 +34,9 @@ This data is retrieved from TradingView Scanner API, Last updated at 2026-12-19T
 ## Technical Indicators
 | RSI | Stoch.K | Stoch.D | CCI20 | ADX | ADX-DI | AO | Mom | MACD | MACD | W.R | HullMA9 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 60.36 | 90.31 | 92.06 | 109.97 | 20.56 | 15.91 | 1658.06 | 2356.36 | 390.87 | 101.54 | -8.35 | 47402.15 |
+| 56.18 | 84.80 | 88.44 | 79.62 | 19.93 | 16.94 | 1622.38 | 2234.20 | 382.03 | 156.61 | -20.22 | 47075.97 |
 
 ## EMA & SMA
 | EMA10 | SMA10 | EMA20 | SMA20 | EMA30 | SMA30 | EMA50 | SMA50 | EMA100 | SMA100 | EMA200 | SMA200 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 46510.72 | 46361.44 | 46051.96 | 45638.44 | 45984.85 | 45267.78 | 46344.65 | 46121.76 | 48483.71 | 46865.99 | 53783.64 | 53799.39 |
+| 46530.86 | 46576.82 | 46105.54 | 45782.35 | 46025.31 | 45316.17 | 46355.06 | 46121.65 | 48446.58 | 46807.68 | 53712.24 | 53707.27 |
